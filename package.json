@@ -3,6 +3,6 @@
   "private": true,
   "version": "1.0.0",
   "dependencies": {
-    "reveal.js": "~5.2.1"
+    "reveal.js": "~6.0.2"
   }
 }
