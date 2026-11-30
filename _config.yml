@@ -102,6 +102,12 @@ reveal:
   maxScale: 1.5
 
 exclude: [
+  "node_modules",
+  "script",
+  "package.json",
+  "package-lock.json",
+  "README.md",
+  "SECURITY-REVIEW.md",
   "Gemfile",
   "Gemfile.lock",
   "vendor",
