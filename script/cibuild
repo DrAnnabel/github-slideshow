@@ -1,6 +1,4 @@
 #!/bin/sh
-
-set -e
-
-bundle exec jekyll build --baseurl "."
-htmlproofer _site/index.html --empty-alt-ignore
+set -eu
+bundle exec jekyll build --baseurl "${JEKYLL_BASEURL:-/github-slideshow}"
+bundle exec ruby script/check-links.rb
