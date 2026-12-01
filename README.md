@@ -20,7 +20,7 @@ For a local preview, run `script/server --baseurl /github-slideshow`.
 
 The only slide lives in `_posts/0000-01-01-intro.md`. Add Markdown posts to
 extend the deck. The Moon theme, Markdown, highlighting, and speaker notes
-use reveal.js 5.2.1. After an npm update, run `node script/vendor-reveal.mjs`
+use reveal.js 6.0.2. After an npm update, run `node script/vendor-reveal.mjs`
 and commit the refreshed `assets/reveal` files together with the lockfile.
 Only browser runtime assets are published; upstream demos and servers are excluded.
 
