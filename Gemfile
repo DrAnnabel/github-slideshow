@@ -1,5 +1,11 @@
 source "https://rubygems.org"
 
-gem 'github-pages', '>= 201'
-gem 'html-proofer', '>= 3.13.0'
-gem 'tzinfo-data', platforms: [:mingw, :mswin, :x64_mingw]
+ruby '>= 3.3'
+
+# Depend on the plugins this slideshow actually uses, rather than the legacy
+# github-pages bundle, which pins vulnerable and unused dependencies.
+gem 'jekyll', '~> 4.4'
+gem 'jemoji', '~> 0.13'
+gem 'html-proofer', '~> 5.0'
+gem 'webrick', '~> 1.9'
+gem 'tzinfo-data', platforms: [:windows, :jruby]
