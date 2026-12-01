@@ -1,21 +1,20 @@
-# Security Policy
+# Security policy
 
-## Supported Versions
+## Supported versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Security fixes apply to the latest `master` branch of this GitHub training
+slideshow. Older commits and dependency versions are not maintained separately.
+Use the committed Ruby and npm lockfiles when building the site.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+## Reporting a vulnerability
 
-## Reporting a Vulnerability
+Please report security vulnerabilities privately using GitHub's
+[Report a vulnerability](https://github.com/DrAnnabel/github-slideshow/security/advisories/new)
+form. Private vulnerability reporting is enabled for this repository.
 
-Use this section to tell people how to report a vulnerability.
+Include the affected file or dependency, reproduction steps, and the expected
+security impact. Avoid posting secrets, exploit details, or sensitive data in
+public issues or pull requests. Use ordinary issues for non-security bugs.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+Reports will be reviewed by the repository maintainer. There is no guaranteed
+response time or separate long-term support commitment for this training project.
